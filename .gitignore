@@ -1,1 +1,4 @@
-password.txt
+passwords/
+app.js
+table.js
+*.css
